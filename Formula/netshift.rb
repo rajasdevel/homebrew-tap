@@ -12,23 +12,23 @@ class Netshift < Formula
   # repository, which takes the checksums from the release's SHA256SUMS.
   on_macos do
     on_arm do
-      url "https://github.com/rajasdevel/netshift/releases/download/v0.7.1/netshift_0.7.1_darwin_arm64.tar.gz"
-      sha256 "4bf8b021b78bebdfd57e4fed00136c8dd87593941e0e14e6faab15547b0cee32"
+      url "https://github.com/rajasdevel/netshift/releases/download/v0.8.0/netshift_0.8.0_darwin_arm64.tar.gz"
+      sha256 "20b10711122170f0a5bbf502675a49ea9e91cc2501569e321227ac8ef1331416"
     end
     on_intel do
-      url "https://github.com/rajasdevel/netshift/releases/download/v0.7.1/netshift_0.7.1_darwin_amd64.tar.gz"
-      sha256 "c0ef9567585171ea4b44a55eb79e57133db6ecd4a89f119bd3b33a20f641b440"
+      url "https://github.com/rajasdevel/netshift/releases/download/v0.8.0/netshift_0.8.0_darwin_amd64.tar.gz"
+      sha256 "9de5cb777237ba0b35320614a1e2a801419bf49d588171061245dbf858e36359"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rajasdevel/netshift/releases/download/v0.7.1/netshift_0.7.1_linux_arm64.tar.gz"
-      sha256 "79cb62c3f4c2652444a389ec00c8c03b331a7abb55bd786307b2648afd560bed"
+      url "https://github.com/rajasdevel/netshift/releases/download/v0.8.0/netshift_0.8.0_linux_arm64.tar.gz"
+      sha256 "c474ff9486ab09a4a25dcf1f6e65f4112eb77541167d051a6c47ddc9b2076c84"
     end
     on_intel do
-      url "https://github.com/rajasdevel/netshift/releases/download/v0.7.1/netshift_0.7.1_linux_amd64.tar.gz"
-      sha256 "d89eb10e8ff47ffaf6774903bcb71fa9abe732e6a9db803d0515bd51e96d7d5a"
+      url "https://github.com/rajasdevel/netshift/releases/download/v0.8.0/netshift_0.8.0_linux_amd64.tar.gz"
+      sha256 "2d4592d2c51929da08a67243dd79f6909f0c9ca55791043ce8562881d5444b98"
     end
   end
 
